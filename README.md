@@ -1,0 +1,1 @@
+A video capture program that integrates scikit-learn models trained from the extracted MediaPipe hand landmark features from the dataset of ASL hand sign images, capable of detecting real-time hand landmarks and generating predictions for ASL hand signs.
